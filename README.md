@@ -83,6 +83,8 @@ HADOは、ARスポーツの可能性を切り拓く重要な先駆的競技と�
 - `world.md` — 未来社会とARスポーツを取り巻く世界
 - `writing-guide.md` — 短編集の編集方針・執筆ルール
 - `short-stories/` — 独立して読める短編作品
+  - [いつもの視界](short-stories/itsumo-no-shikai.md)
+  - [八十秒の外側](short-stories/eighty-seconds-outside.md)
 - `NOTES/` — アイデア、問い、未確定事項
 
 ## Project status
