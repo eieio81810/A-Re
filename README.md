@@ -86,6 +86,9 @@ HADOは、ARスポーツの可能性を切り拓く重要な先駆的競技と�
   - [いつもの視界](short-stories/itsumo-no-shikai.md)
   - [八十秒の外側](short-stories/eighty-seconds-outside.md)
 - `NOTES/` — アイデア、問い、未確定事項
+  - [短編から生まれた問い](NOTES/short-story-questions.md)
+  - [スポーツ興行・事業モデル調査](NOTES/sports-business-models.md)
+  - [eスポーツを参考にした競技IP主導型ビジネスモデル](NOTES/esports-business-models.md)
 
 ## Project status
 
